@@ -145,17 +145,17 @@ Kegiatan ini telah dilaksanakan pada:
 | | |
 |---|---|
 | **Hari/Tanggal** | Sabtu, 14 November 2026 |
-| **Jam** | 08.00–16.06 WIB |
+| **Jam** | 08.30–17.01 WIB |
 | **Tempat** | Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS |
 | **Kegiatan Pasca Pelatihan (KPP)** | 14–27 November 2026 |
 
 ### 2.3 Deskripsi Kegiatan
 
-Kegiatan **Be A Better Muslim II (BBM 2)** merupakan rangkaian *upgrading* kader JMMI ITS bagi Staf Muda Kabinet Ekselensi angkatan 2025 yang terdiri atas pelatihan tatap muka satu hari penuh pada **Sabtu, 14 November 2026** (pukul 08.00–16.06 WIB) dan dilanjutkan dengan Kegiatan Pasca Pelatihan (KPP) hingga **27 November 2026**. Rangkaian pelatihan mengikuti alur **Paham, Mampu, dan Mau** dalam tiga sesi utama (pagi berfokus pada biro, siang berfokus pada koordinasi lintas tim, dan sore berfokus pada penguatan ruhiyah serta kesadaran khidmah).
+Kegiatan **Be A Better Muslim II (BBM 2)** merupakan rangkaian *upgrading* kader JMMI ITS bagi Staf Muda Kabinet Ekselensi angkatan 2025 yang terdiri atas pelatihan tatap muka satu hari penuh pada **Sabtu, 14 November 2026** (pukul 08.30–17.01 WIB) dan dilanjutkan dengan Kegiatan Pasca Pelatihan (KPP) hingga **27 November 2026**. Rangkaian pelatihan mengikuti alur **Paham, Mampu, dan Mau** dalam tiga sesi utama (pagi berfokus pada biro, siang berfokus pada koordinasi lintas tim, dan sore berfokus pada penguatan ruhiyah serta kesadaran khidmah).
 
 Rangkaian hari-H dibuka dengan registrasi peserta, sambutan Ketua Pelaksana dan Ketua Umum JMMI ITS, serta *Stadium Generale* bertajuk *“Semangat Bermasjid dan Ruh Khidmah”* yang disampaikan oleh **Moch. Alif Nasrullah** (menggantikan Pembina JMMI ITS Dr. Candra Irawan, S.T., M.T.). Setelah itu, peserta mengerjakan *Pre-Test* (20 soal pilihan ganda) sebelum memasuki empat materi inti dan satu Simulasi Taktis:
 
-1. **Materi 1: “Arsitektur Amanah”** (`[ISI: nama 2 pemateri aktual yang hadir dari Ketum / Waket I / Waket II]`) — membahas hierarki, peran fungsionaris, transisi organogram, dan peta wewenang menurut konvensi struktur kabinet saat ini. Pada pelaksanaannya, materi ini disampaikan oleh 2 orang pemateri (dari rencana 3 orang).
+1. **Materi 1: “Arsitektur Amanah”** (Muhammad Hazal Ma’aly Mahmud dan Ade Dzakwan) — membahas hierarki, peran fungsionaris, transisi organogram, dan peta wewenang menurut konvensi struktur kabinet saat ini. Pada pelaksanaannya, materi ini disampaikan oleh 2 orang pemateri (dari rencana 3 orang).
 2. **Materi 2: “Seni Eksekusi”** (Farhandito Apbrilliant Sulthon) — membahas kepemimpinan tim lapangan, penyusunan proker realistis, mitigasi kendala eksternal, dan studi kasus Jaulah LDK.
 3. **Materi 3: “Simpul Organisasi”** (Waket III & Staf Ahli Badan Personalia) — membahas prinsip komunikasi, kolaborasi lintas tim, etika eskalasi, dan adaptabilitas struktur.
 4. **Simulasi Taktis (Live Game)** — peserta dikelompokkan ke dalam **6 meja** (dari rencana 8 meja) untuk menjalankan proyek fiktif menuju Hari Puncak dengan 16 relasi koordinasi searah dan dinamika *inject* lapangan, kemudian dilanjutkan sesi presentasi hasil dan ulasan. Penyesuaian jumlah meja terjadi karena Biro Usaha Mandiri hanya dihadiri 1 orang peserta yang baru bergabung di pertengahan sesi (sehingga didampingi oleh Wakil Bidang 3), serta Biro Relasi dan Hubungan Eksternal tidak memiliki perwakilan yang mengikuti simulasi.
@@ -168,13 +168,12 @@ Seusai setiap materi, peserta mengisi **Form Umpan Balik** yang menilai pemateri
 Setelah hari-H, peserta melaksanakan **Kegiatan Pasca Pelatihan (KPP)** sejak selesainya acara hingga **27 November 2026**, dengan rincian realisasi:
 1. **Ngopi Khidmah:** Terlaksana pada sebagian besar biro dengan capaian sesi per biro: Biro Amaliyah Yaumiyah (4/4), Biro Pengabdian Masyarakat (4/4), Biro Manajemen Event (3/4), Biro Kajian & Inovasi Dakwah (2/4), Biro Digital Production (2/4), Biro Media Analysis & Strategi (1/4), Biro Usaha Mandiri (1/4), dan Biro Relasi & Hubungan Eksternal (0/4).
 2. **1-Page Canvas Biro Masa Depan & Botol Aspirasi Ruang Tumbuh:** Terkumpul dari **6 dari 8 biro** (Biro Digital Production dan Biro Media Analysis & Strategi tidak mengumpulkan).
-3. **Form Minat Peran:** `[ISI: ringkasan rekap Form Minat Peran, yaitu jumlah pengisi dan sebaran kategori Siap / Siap dengan syarat / Ragu / Belum bisa periode depan]`.
 
 ### 2.4 Peserta Kegiatan
 
 Sasaran kegiatan “Be A Better Muslim II (BBM 2)” adalah seluruh Staf Muda JMMI ITS Kabinet Ekselensi Angkatan 2025 dari delapan biro (Biro Manajemen Event, Biro Pengabdian Masyarakat, Biro Kajian & Inovasi Dakwah, Biro Usaha Mandiri, Biro Amaliyah Yaumiyah, Biro Digital Production, Biro Media Analysis & Strategi, dan Biro Relasi & Hubungan Eksternal), dengan target awal sebanyak 50–70 orang.
 
-Pada pelaksanaannya, kegiatan ini dihadiri oleh **±25 orang** peserta dan melibatkan **±10 orang** panitia. Daftar nama dan rincian kehadiran peserta terlampir pada **Lampiran 2**.
+Pada pelaksanaannya, kegiatan ini dihadiri oleh **±32 orang** peserta dan melibatkan **±10 orang** panitia. Daftar nama dan rincian kehadiran peserta terlampir pada **Lampiran 2**.
 
 ### 2.5 Capaian Kegiatan
 
@@ -197,7 +196,7 @@ Capaian utama pelaksanaan kegiatan “Be A Better Muslim II (BBM 2)” meliputi:
 | Materi 4: “Saujana Manarul Ilmi” | 21 | 3,97 | 3,96 | 3,97 |
 | **Seluruh materi** | **101** | **3,92** | **3,93** | **3,92** |
 
-*Catatan: pada Materi 1, penilaian pemateri adalah rerata seluruh blok penilaian pada formulir. Dari lima aspek pemateri, nilai tertinggi ada pada Keruntutan Materi (3,94) dan terendah pada Pengalokasian Waktu (3,89). Dari empat aspek materi, nilai tertinggi ada pada Kejelasan Materi (3,95) dan terendah pada Kedalaman Pembahasan (3,91).*
+*Catatan: pada Materi 1, formulir memuat tiga blok penilaian pemateri sesuai rencana awal sehingga penilaian pemateri adalah rerata ketiga blok tersebut. Dari lima aspek pemateri, nilai tertinggi ada pada Keruntutan Materi (3,94) dan terendah pada Pengalokasian Waktu (3,89). Dari empat aspek materi, nilai tertinggi ada pada Kejelasan Materi (3,95) dan terendah pada Kedalaman Pembahasan (3,91).*
 
 Masukan kritik dan saran yang menonjol dari peserta:
 1. **Keterbacaan slide:** ukuran huruf pada slide Materi 1 dinilai terlalu kecil sehingga sulit terbaca dari barisan belakang, dan sebagian slide terpotong saat ditayangkan.
@@ -229,7 +228,7 @@ Terdapat perubahan pemateri pada sesi *Stadium Generale* (Dr. Candra Irawan, S.T
 Kurangnya jumlah mentor/pendamping simulasi sehingga belum dapat mendampingi keseluruhan kelompok secara merata. Selain itu, rendahnya kehadiran dari beberapa biro menyebabkan simulasi hanya terbentuk dalam 6 meja (Biro Usaha Mandiri hanya dihadiri 1 orang sejak pertengahan sesi, sedangkan Biro Relasi dan Hubungan Eksternal tidak memiliki perwakilan yang mengikuti simulasi).
 
 **Sie Registrasi dan Data (Kestari)**  
-Tingkat kehadiran peserta masih menjadi kendala utama (hanya ±25 orang yang hadir; sejumlah Staf Muda tidak hadir baik dengan izin maupun tanpa keterangan), serta kepatuhan pengumpulan KPP belum merata di seluruh biro (terutama pada Biro Relasi dan Hubungan Eksternal, Media Analysis & Strategi, dan Digital Production).
+Tingkat kehadiran peserta masih menjadi kendala utama (hanya ±32 orang yang hadir; sejumlah Staf Muda tidak hadir baik dengan izin maupun tanpa keterangan), serta kepatuhan pengumpulan KPP belum merata di seluruh biro (terutama pada Biro Relasi dan Hubungan Eksternal, Media Analysis & Strategi, dan Digital Production).
 
 **Sie Konsumsi**  
 `[ISI: kendala konsumsi terkait selisih jumlah peserta hadir dengan porsi yang dipesan, jika ada]`
@@ -382,28 +381,33 @@ Tempat : Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS
 Hari/Tanggal : Sabtu, 14 November 2026  
 Tempat : Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS  
 
-> *Catatan: Jam di bawah ini mengacu pada jadwal rencana dan realisasi pelaksanaan hari-H yang berjalan sesuai rundown, dengan pemutakhiran pemateri aktual.*
+> *Catatan: Jam di bawah ini mengacu pada Rundown FIX hari-H, dengan pemutakhiran pemateri aktual.*
 
 | Mulai | Selesai | Durasi | Kegiatan | Keterangan |
 |---|---|---|---|---|
-| 08.00 | 08.30 | 0:30:00 | Registrasi Peserta | Sie Acara |
-| 08.30 | 08.35 | 0:05:00 | Pembukaan oleh MC | MC |
-| 08.35 | 08.38 | 0:03:00 | Sambutan Ketua Pelaksana | Bara Ardiwinata |
-| 08.38 | 08.41 | 0:03:00 | Sambutan Ketua Umum JMMI ITS | Muhammad Hazal Ma’aly Mahmud |
-| 08.41 | 09.11 | 0:30:00 | Stadium Generale: "Semangat Bermasjid dan Ruh Khidmah" | Moch. Alif Nasrullah (menggantikan Dr. Candra Irawan, S.T., M.T.) |
-| 09.11 | 09.21 | 0:10:00 | Pre-Test (20 soal pilihan ganda) via QR | Operator |
-| 09.21 | 10.21 | 1:00:00 | Materi 1: "Arsitektur Amanah" | 2 pemateri (`[ISI: nama 2 pemateri dari Ketum/Waket I/Waket II]`) |
-| 10.21 | 11.21 | 1:00:00 | Materi 2: "Seni Eksekusi" | Farhandito Apbrilliant Sulthon |
-| 11.21 | 12.06 | 0:45:00 | Salat Dzuhur dan Ishoma | Seluruh Panitia & Peserta |
-| 12.06 | 13.06 | 1:00:00 | Materi 3: "Simpul Organisasi" | Waket III & Staf Ahli Badan Personalia |
-| 13.06 | 13.11 | 0:05:00 | Briefing Simulasi Taktis | Ketua Pelaksana |
-| 13.11 | 13.41 | 0:30:00 | Simulasi Taktis (Live Game) | Badan Personalia |
-| 13.41 | 14.11 | 0:30:00 | Presentasi Singkat Hasil Simulasi dan Ulasan | BPH & Kabiro |
-| 14.11 | 14.41 | 0:30:00 | Salat Ashar | Seluruh Panitia & Peserta |
-| 14.41 | 15.41 | 1:00:00 | Materi 4: "Saujana Manarul Ilmi" | M. Fakhri Imamul Huda |
-| 15.41 | 15.51 | 0:10:00 | Post-Test via QR | Sie Acara |
-| 15.51 | 16.01 | 0:10:00 | Briefing Penugasan KPP dan pembagian kit fisik per biro | Ketua Pelaksana |
-| 16.01 | 16.06 | 0:05:00 | Penutup dan foto bersama (doa penutup) | MC |
+| 08.30 | 09.15 | 0:45:00 | Registrasi Peserta | Sie Acara |
+| 09.15 | 09.20 | 0:05:00 | Pembukaan oleh MC | MC |
+| 09.20 | 09.23 | 0:03:00 | Sambutan Ketua Pelaksana | Bara Ardiwinata |
+| 09.23 | 09.26 | 0:03:00 | Sambutan Ketua Umum JMMI ITS | Muhammad Hazal Ma’aly Mahmud |
+| 09.26 | 09.56 | 0:30:00 | Stadium Generale: "Semangat Bermasjid dan Ruh Khidmah" | Moch. Alif Nasrullah (menggantikan Pembina JMMI ITS, Dr. Candra Irawan, S.T., M.T.) |
+| 09.56 | 10.06 | 0:10:00 | Pre-Test (20 soal pilihan ganda) via QR | Operator |
+| 10.06 | 11.06 | 1:00:00 | Materi 1: "Arsitektur Amanah" | Muhammad Hazal Ma’aly Mahmud dan Ade Dzakwan |
+| 11.06 | 11.11 | 0:05:00 | Pengisian Form Umpan Balik dan penyerahan sertifikat pemateri | Sie Acara |
+| 11.11 | 11.36 | 0:25:00 | Salat Dzuhur | Seluruh Panitia & Peserta |
+| 11.36 | 12.36 | 1:00:00 | Materi 2: "Seni Eksekusi" | Farhandito Apbrilliant Sulthon |
+| 12.36 | 12.41 | 0:05:00 | Pengisian Form Umpan Balik dan penyerahan sertifikat pemateri | Sie Acara |
+| 12.41 | 12.56 | 0:15:00 | Istirahat dan Makan Siang | Seluruh Panitia |
+| 12.56 | 13.56 | 1:00:00 | Materi 3: "Simpul Organisasi" | Waket III & Staf Ahli Badan Personalia |
+| 13.56 | 14.01 | 0:05:00 | Pengisian Form Umpan Balik dan penyerahan sertifikat pemateri | Sie Acara |
+| 14.01 | 14.06 | 0:05:00 | Briefing Simulasi Taktis | Ketua Pelaksana |
+| 14.06 | 14.36 | 0:30:00 | Simulasi Taktis (Live Game) | Badan Personalia |
+| 14.36 | 15.01 | 0:25:00 | Salat Ashar | Seluruh Panitia & Peserta |
+| 15.01 | 15.31 | 0:30:00 | Presentasi Singkat Hasil Simulasi dan Ulasan | Seluruh Panitia, BPH & Kabiro |
+| 15.31 | 16.31 | 1:00:00 | Materi 4: "Saujana Manarul Ilmi" | M. Fakhri Imamul Huda |
+| 16.31 | 16.36 | 0:05:00 | Pengisian Form Umpan Balik dan penyerahan sertifikat pemateri | Sie Acara |
+| 16.36 | 16.46 | 0:10:00 | Post-Test via QR | Sie Acara |
+| 16.46 | 16.56 | 0:10:00 | Briefing Penugasan KPP dan pembagian kit fisik per biro | Ketua Pelaksana |
+| 16.56 | 17.01 | 0:05:00 | Penutup dan foto bersama (doa penutup) | MC |
 
 <div style="page-break-after: always;"></div>
 
@@ -529,18 +533,18 @@ Berikut berkas foto yang sudah terhimpun di repositori beserta status kelengkapa
 **Pelaksanaan Kegiatan**  
 Waktu dan tempat penyelenggaraan:  
 - **Hari/tanggal:** Sabtu, 14 November 2026  
-- **Waktu:** 08.00–16.06 WIB  
+- **Waktu:** 08.30–17.01 WIB  
 - **Tempat:** Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS Surabaya  
 
 **Komponen**  
 - **Jumlah panitia:** ±10 orang  
-- **Jumlah peserta:** ±25 orang  
+- **Jumlah peserta:** ±32 orang  
 
 **Agenda Kegiatan**  
 Pembukaan, Sambutan Ketua Pelaksana dan Ketua Umum, *Stadium Generale* oleh Moch. Alif Nasrullah, *Pre-Test*, Materi 1 (“Arsitektur Amanah”), Materi 2 (“Seni Eksekusi”), Ishoma Dzuhur, Materi 3 (“Simpul Organisasi”), *Briefing* dan Simulasi Taktis, Presentasi Hasil Simulasi, Salat Ashar, Materi 4 (“Saujana Manarul Ilmi”), *Post-Test*, *Briefing* KPP, dan Penutup.
 
 **Deskripsi Pelaksanaan**  
-Kegiatan BBM 2 JMMI ITS 2026 dilaksanakan secara luring pada Sabtu, 14 November 2026 mulai pukul 08.00 hingga 16.06 WIB di Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS sesuai dengan susunan acara. Pada pelaksanaannya, sesi *Stadium Generale* diisi oleh Moch. Alif Nasrullah menggantikan Dr. Candra Irawan, S.T., M.T., dan Materi 1 disampaikan oleh 2 orang pemateri. Sesi Simulasi Taktis diikuti oleh 6 meja (Biro Usaha Mandiri hanya dihadiri 1 orang peserta sejak pertengahan sesi dan didampingi oleh Wakil Bidang 3, sedangkan Biro Relasi dan Hubungan Eksternal tidak mengikuti simulasi) dengan capaian 12 dari 16 relasi berstatus *Deal*. Peserta mengikuti seluruh rangkaian acara dengan antusias dan aktif hingga penutupan, disertai peningkatan rerata skor pemahaman dari 92,12 (*Pre-Test*) menjadi 95,26 (*Post-Test*).
+Kegiatan BBM 2 JMMI ITS 2026 dilaksanakan secara luring pada Sabtu, 14 November 2026 mulai pukul 08.30 hingga 17.01 WIB di Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS sesuai dengan susunan acara. Pada pelaksanaannya, sesi *Stadium Generale* diisi oleh Moch. Alif Nasrullah menggantikan Dr. Candra Irawan, S.T., M.T., dan Materi 1 disampaikan oleh 2 orang pemateri. Sesi Simulasi Taktis diikuti oleh 6 meja (Biro Usaha Mandiri hanya dihadiri 1 orang peserta sejak pertengahan sesi dan didampingi oleh Wakil Bidang 3, sedangkan Biro Relasi dan Hubungan Eksternal tidak mengikuti simulasi) dengan capaian 12 dari 16 relasi berstatus *Deal*. Peserta mengikuti seluruh rangkaian acara dengan antusias dan aktif hingga penutupan, disertai peningkatan rerata skor pemahaman dari 92,12 (*Pre-Test*) menjadi 95,26 (*Post-Test*).
 
 Demikian berita acara ini dibuat dengan sebenar-benarnya untuk dapat dipertanggungjawabkan sebagaimana mestinya.
 
