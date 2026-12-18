@@ -163,10 +163,12 @@ Rangkaian hari-H dibuka dengan registrasi peserta, sambutan Ketua Pelaksana dan 
 
 Secara keseluruhan, acara hari-H berjalan lancar sesuai susunan acara. Peserta menunjukkan antusiasme yang baik dalam menyimak materi serta aktif berdiskusi dan menyelesaikan tugas-tugas selama Simulasi Taktis, meskipun dari sisi tingkat kehadiran masih terdapat sejumlah peserta yang tidak hadir baik dengan izin maupun tanpa keterangan.
 
+Seusai setiap materi, peserta mengisi **Form Umpan Balik** yang menilai pemateri (penguasaan materi, cara penyampaian, persiapan, pengalokasian waktu, dan keruntutan materi) serta materi (kejelasan, kemudahan dipahami, relevansi dengan kebutuhan dan peran di organisasi, dan kedalaman pembahasan) pada skala 1–4, dilengkapi isian kritik dan saran. Hasilnya dirangkum pada subbab 2.5.
+
 Setelah hari-H, peserta melaksanakan **Kegiatan Pasca Pelatihan (KPP)** sejak selesainya acara hingga **27 November 2026**, dengan rincian realisasi:
 1. **Ngopi Khidmah:** Terlaksana pada sebagian besar biro dengan capaian sesi per biro: Biro Amaliyah Yaumiyah (4/4), Biro Pengabdian Masyarakat (4/4), Biro Manajemen Event (3/4), Biro Kajian & Inovasi Dakwah (2/4), Biro Digital Production (2/4), Biro Media Analysis & Strategi (1/4), Biro Usaha Mandiri (1/4), dan Biro Relasi & Hubungan Eksternal (0/4).
 2. **1-Page Canvas Biro Masa Depan & Botol Aspirasi Ruang Tumbuh:** Terkumpul dari **6 dari 8 biro** (Biro Digital Production dan Biro Media Analysis & Strategi tidak mengumpulkan).
-3. **Form Minat Peran & Form Umpan Balik:** `[ISI: ringkasan hasil analisis Form Umpan Balik dan Form Minat Peran setelah data spreadsheet terbaca]`.
+3. **Form Minat Peran:** `[ISI: ringkasan rekap Form Minat Peran, yaitu jumlah pengisi dan sebaran kategori Siap / Siap dengan syarat / Ragu / Belum bisa periode depan]`.
 
 ### 2.4 Peserta Kegiatan
 
@@ -180,10 +182,28 @@ Capaian utama pelaksanaan kegiatan “Be A Better Muslim II (BBM 2)” meliputi:
 
 1. **Peningkatan Pemahaman Materi (Pre-Test & Post-Test):** Rerata skor peserta meningkat dari **92,12** pada *Pre-Test* menjadi **95,26** pada *Post-Test* (peningkatan sebesar **+3,14 poin**; perhitungan *N-Gain* tidak dilakukan).
 2. **Simulasi Taktis:** Sebanyak **12 dari 16 relasi koordinasi (75%)** berhasil mencapai kesepakatan berstatus *Deal* pada `PAPAN_JARING` (penilaian rubrik *SKOR_EVALUASI* tidak dilakukan).
-3. **Umpan Balik Peserta:** `[ISI: hasil analisis Form Umpan Balik dari spreadsheet]`
+3. **Umpan Balik Peserta (Form Umpan Balik):** Terkumpul **101 isian** dari empat sesi materi. Peserta menilai sangat baik, dengan rerata keseluruhan **3,92 dari 4,00** (penilaian pemateri 3,92 dan penilaian materi 3,93). Sebanyak **92,7%** dari 1.314 nilai yang diberikan adalah 4, dan hanya 8 nilai (0,6%) yang bernilai 2 atau lebih rendah. Rincian per materi disajikan pada Tabel 2.1.
 4. **Kegiatan Pasca Pelatihan (KPP):**
    - **Ngopi Khidmah:** Amaliyah (4/4), Pengmas (4/4), Maven (3/4), KID (2/4), Digipro (2/4), Medsist (1/4), Usaha Mandiri (1/4), dan Relasi (0/4).
    - **1-Page Canvas Biro Masa Depan:** Terkumpul dari **6 dari 8 biro** (Digipro dan Medsist tidak mengumpulkan).
+
+**Tabel 2.1 Rerata Penilaian Form Umpan Balik per Materi (skala 1–4)**
+
+| Materi | Jumlah Isian | Penilaian Pemateri | Penilaian Materi | Rerata Gabungan |
+|---|---|---|---|---|
+| Materi 1: “Arsitektur Amanah” | 28 | 3,89 | 3,87 | 3,88 |
+| Materi 2: “Seni Eksekusi” | 27 | 3,97 | 3,98 | 3,98 |
+| Materi 3: “Simpul Organisasi” | 25 | 3,91 | 3,93 | 3,91 |
+| Materi 4: “Saujana Manarul Ilmi” | 21 | 3,97 | 3,96 | 3,97 |
+| **Seluruh materi** | **101** | **3,92** | **3,93** | **3,92** |
+
+*Catatan: pada Materi 1, penilaian pemateri adalah rerata seluruh blok penilaian pada formulir. Dari lima aspek pemateri, nilai tertinggi ada pada Keruntutan Materi (3,94) dan terendah pada Pengalokasian Waktu (3,89). Dari empat aspek materi, nilai tertinggi ada pada Kejelasan Materi (3,95) dan terendah pada Kedalaman Pembahasan (3,91).*
+
+Masukan kritik dan saran yang menonjol dari peserta:
+1. **Keterbacaan slide:** ukuran huruf pada slide Materi 1 dinilai terlalu kecil sehingga sulit terbaca dari barisan belakang, dan sebagian slide terpotong saat ditayangkan.
+2. **Pengaturan waktu:** pengalokasian waktu perlu dikelola lebih baik pada Materi 1 dan Materi 3.
+3. **Gaya penyampaian:** peserta menyarankan penyampaian yang lebih interaktif, runtut, dan tidak terpaku pada slide (Materi 1), pengantar dan perumpamaan yang lebih singkat agar inti materi tersampaikan penuh (Materi 3), serta tempo dan nada bicara yang lebih pelan (Materi 4).
+4. **Apresiasi:** mayoritas peserta tidak memberi kritik. Materi 2 dan Materi 4 paling banyak dipuji karena menarik, memotivasi, dan merangkul peserta.
 
 <div style="page-break-after: always;"></div>
 
@@ -255,7 +275,7 @@ Mempertegas komunikasi dan pengingat jadwal kepada tim Medigi serta menghimpun b
 Secara keseluruhan rangkaian acara hari-H berjalan lancar dan sesuai dengan *rundown* yang direncanakan. Ke depannya, persiapan kepanitiaan perlu dimatangkan lebih awal (termasuk menghindarkan jadwal dari agenda besar lain seperti Forum AHWA), jumlah mentor/pendamping simulasi perlu ditambah, serta koordinasi dengan pihak Medigi perlu lebih dipertegas.
 
 **Respon Peserta**  
-Alhamdulillah respon peserta yang hadir sangat baik dan antusias dalam mengikuti materi maupun aktif mengerjakan Simulasi Taktis. Catatan utama yang perlu ditingkatkan adalah tingkat kehadiran peserta serta kelengkapan tindak lanjut KPP di seluruh biro.
+Alhamdulillah respon peserta yang hadir sangat baik dan antusias dalam mengikuti materi maupun aktif mengerjakan Simulasi Taktis. Hal ini tercermin pada Form Umpan Balik dengan rerata penilaian 3,92 dari 4,00, sedangkan masukan utama peserta menyangkut keterbacaan slide, pengaturan waktu, dan gaya penyampaian yang lebih interaktif. Catatan utama yang perlu ditingkatkan adalah tingkat kehadiran peserta serta kelengkapan tindak lanjut KPP di seluruh biro.
 
 **Pencapaian Tujuan**  
 InsyaAllah tujuan kegiatan tercapai dengan baik. Hal ini tercermin dari meningkatnya pemahaman peserta (rerata *Pre-Test* 92,12 menjadi 95,26 pada *Post-Test*), tercapainya 12 dari 16 kesepakatan relasi pada Simulasi Taktis, serta terlaksananya KPP pada mayoritas biro sebagai bekal menuju kepengurusan selanjutnya.
