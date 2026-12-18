@@ -173,7 +173,7 @@ Setelah hari-H, peserta melaksanakan **Kegiatan Pasca Pelatihan (KPP)** sejak se
 
 Sasaran kegiatan “Be A Better Muslim II (BBM 2)” adalah seluruh Staf Muda JMMI ITS Kabinet Ekselensi Angkatan 2025 dari delapan biro (Biro Manajemen Event, Biro Pengabdian Masyarakat, Biro Kajian & Inovasi Dakwah, Biro Usaha Mandiri, Biro Amaliyah Yaumiyah, Biro Digital Production, Biro Media Analysis & Strategi, dan Biro Relasi & Hubungan Eksternal), dengan target awal sebanyak 50–70 orang.
 
-Pada pelaksanaannya, kegiatan ini dihadiri oleh **±32 orang** peserta dan melibatkan **±10 orang** panitia. Daftar nama dan rincian kehadiran peserta terlampir pada **Lampiran 2**.
+Pada pelaksanaannya, kegiatan ini dihadiri oleh **±34 orang** peserta dan melibatkan **±10 orang** panitia. Dari jumlah tersebut, 19 orang hadir penuh dan 15 orang hadir sebagian. Daftar nama dan rincian kehadiran peserta terlampir pada **Lampiran 2**.
 
 ### 2.5 Capaian Kegiatan
 
@@ -181,7 +181,7 @@ Capaian utama pelaksanaan kegiatan “Be A Better Muslim II (BBM 2)” meliputi:
 
 1. **Peningkatan Pemahaman Materi (Pre-Test & Post-Test):** Rerata skor peserta meningkat dari **92,12** pada *Pre-Test* menjadi **95,26** pada *Post-Test* (peningkatan sebesar **+3,14 poin**; perhitungan *N-Gain* tidak dilakukan).
 2. **Simulasi Taktis:** Sebanyak **12 dari 16 relasi koordinasi (75%)** berhasil mencapai kesepakatan berstatus *Deal* pada `PAPAN_JARING` (penilaian rubrik *SKOR_EVALUASI* tidak dilakukan).
-3. **Umpan Balik Peserta (Form Umpan Balik):** Terkumpul **101 isian** dari empat sesi materi. Peserta menilai sangat baik, dengan rerata keseluruhan **3,92 dari 4,00** (penilaian pemateri 3,92 dan penilaian materi 3,93). Sebanyak **92,7%** dari 1.314 nilai yang diberikan adalah 4, dan hanya 8 nilai (0,6%) yang bernilai 2 atau lebih rendah. Rincian per materi disajikan pada Tabel 2.1.
+3. **Umpan Balik Peserta (Form Umpan Balik):** Terkumpul **101 isian** dari empat sesi materi. Peserta menilai sangat baik, dengan rerata keseluruhan **3,92 dari 4,00** (penilaian pemateri 3,92 dan penilaian materi 3,93). Sebanyak **92,8%** dari 1.174 nilai yang diberikan adalah 4, dan hanya 8 nilai (0,7%) yang bernilai 2 atau lebih rendah. Rincian per materi disajikan pada Tabel 2.1.
 4. **Kegiatan Pasca Pelatihan (KPP):**
    - **Ngopi Khidmah:** Amaliyah (4/4), Pengmas (4/4), Maven (3/4), KID (2/4), Digipro (2/4), Medsist (1/4), Usaha Mandiri (1/4), dan Relasi (0/4).
    - **1-Page Canvas Biro Masa Depan:** Terkumpul dari **6 dari 8 biro** (Digipro dan Medsist tidak mengumpulkan).
@@ -190,13 +190,13 @@ Capaian utama pelaksanaan kegiatan “Be A Better Muslim II (BBM 2)” meliputi:
 
 | Materi | Jumlah Isian | Penilaian Pemateri | Penilaian Materi | Rerata Gabungan |
 |---|---|---|---|---|
-| Materi 1: “Arsitektur Amanah” | 28 | 3,89 | 3,87 | 3,88 |
+| Materi 1: “Arsitektur Amanah” | 28 | 3,88 | 3,87 | 3,87 |
 | Materi 2: “Seni Eksekusi” | 27 | 3,97 | 3,98 | 3,98 |
 | Materi 3: “Simpul Organisasi” | 25 | 3,91 | 3,93 | 3,91 |
 | Materi 4: “Saujana Manarul Ilmi” | 21 | 3,97 | 3,96 | 3,97 |
 | **Seluruh materi** | **101** | **3,92** | **3,93** | **3,92** |
 
-*Catatan: pada Materi 1, formulir memuat tiga blok penilaian pemateri sesuai rencana awal sehingga penilaian pemateri adalah rerata ketiga blok tersebut. Dari lima aspek pemateri, nilai tertinggi ada pada Keruntutan Materi (3,94) dan terendah pada Pengalokasian Waktu (3,89). Dari empat aspek materi, nilai tertinggi ada pada Kejelasan Materi (3,95) dan terendah pada Kedalaman Pembahasan (3,91).*
+*Catatan: pada Materi 1, formulir memuat tiga blok penilaian pemateri sesuai rencana awal. Blok untuk pemateri yang tidak menyampaikan Materi 1 tidak dihitung, sehingga penilaian pemateri adalah rerata dua blok lainnya. Dari lima aspek pemateri, nilai tertinggi ada pada Keruntutan Materi (3,94) dan terendah pada Penguasaan Materi (3,89). Dari empat aspek materi, nilai tertinggi ada pada Kejelasan Materi (3,95) dan terendah pada Kedalaman Pembahasan (3,91).*
 
 Masukan kritik dan saran yang menonjol dari peserta:
 1. **Keterbacaan slide:** ukuran huruf pada slide Materi 1 dinilai terlalu kecil sehingga sulit terbaca dari barisan belakang, dan sebagian slide terpotong saat ditayangkan.
@@ -222,13 +222,13 @@ Timeline pelaksanaan kegiatan berbarengan dengan agenda Forum AHWA JMMI ITS 2026
 `[ISI: kendala spesifik terkait anggaran/pencairan/nota jika ada]`
 
 **Sie Acara**  
-Terdapat perubahan pemateri pada sesi *Stadium Generale* (Dr. Candra Irawan, S.T., M.T. berhalangan hadir dan digantikan oleh Moch. Alif Nasrullah) serta Materi 1 hanya diisi oleh 2 orang pemateri dari rencana 3 orang.
+Terdapat perubahan pemateri pada sesi *Stadium Generale* (Dr. Candra Irawan, S.T., M.T. berhalangan hadir dan digantikan oleh Moch. Alif Nasrullah) serta Materi 1 hanya diisi oleh 2 orang pemateri dari rencana 3 orang karena Moch. Alif Nasrullah, yang dijadwalkan sebagai pemateri, menggantikan Pembina pada *Stadium Generale* dan tidak menyampaikan Materi 1.
 
 **Sie Simulasi**  
 Kurangnya jumlah mentor/pendamping simulasi sehingga belum dapat mendampingi keseluruhan kelompok secara merata. Selain itu, rendahnya kehadiran dari beberapa biro menyebabkan simulasi hanya terbentuk dalam 6 meja (Biro Usaha Mandiri hanya dihadiri 1 orang sejak pertengahan sesi, sedangkan Biro Relasi dan Hubungan Eksternal tidak memiliki perwakilan yang mengikuti simulasi).
 
 **Sie Registrasi dan Data (Kestari)**  
-Tingkat kehadiran peserta masih menjadi kendala utama (hanya ±32 orang yang hadir; sejumlah Staf Muda tidak hadir baik dengan izin maupun tanpa keterangan), serta kepatuhan pengumpulan KPP belum merata di seluruh biro (terutama pada Biro Relasi dan Hubungan Eksternal, Media Analysis & Strategi, dan Digital Production).
+Tingkat kehadiran peserta masih menjadi kendala utama (hanya ±34 orang yang hadir; sejumlah Staf Muda tidak hadir baik dengan izin maupun tanpa keterangan), serta kepatuhan pengumpulan KPP belum merata di seluruh biro (terutama pada Biro Relasi dan Hubungan Eksternal, Media Analysis & Strategi, dan Digital Production).
 
 **Sie Konsumsi**  
 `[ISI: kendala konsumsi terkait selisih jumlah peserta hadir dengan porsi yang dipesan, jika ada]`
@@ -361,11 +361,51 @@ Surabaya, 13 Desember 2026
 Hari/Tanggal : Sabtu, 14 November 2026  
 Tempat : Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS  
 
-| No | Nama | NRP | Biro / Keterangan |
-|---|---|---|---|
-| 1 | `[ISI: Nama Peserta]` | `[ISI: NRP]` | `[ISI: Biro]` |
-| 2 | `[ISI: Nama Peserta]` | `[ISI: NRP]` | `[ISI: Biro]` |
-| 3 | ... | ... | ... |
+**A. Peserta Hadir Penuh (19 orang)**
+
+| No | Nama | NRP |
+|---|---|---|
+| 1 | Muhammad Fasya Atthaya Rosyada | 5054251006 |
+| 2 | Muhammad Murthada Muthahari Nasruddin Dewang | 5012251157 |
+| 3 | Muhammad Rayhan Fasya Mustafa | 5013251027 |
+| 4 | Nashwa Sekar Pambayun | `[ISI: NRP]` |
+| 5 | Teuku Rafif Rizqullah | 5014251036 |
+| 6 | Aziz Rahmad Arifin | 5054251002 |
+| 7 | Aflahal Lathifah Wisam | 5003251011 |
+| 8 | Diva Oliviani | 5002251074 |
+| 9 | Martie Tanzihatushafa | 2043251016 |
+| 10 | Tsalits Putri Nur Afina | 5057251008 |
+| 11 | Fazle Mawla Febrio Rhizky | 5001251145 |
+| 12 | Muhamad Rifqi Abdilah | 5002251134 |
+| 13 | Vita Dwi Artha Lestari | 5002251009 |
+| 14 | Firaas Agra Syarof | 5050251042 |
+| 15 | Awisya Shafa Kamila Widihantoro | 5030251078 |
+| 16 | Namira Fadilah Berliana Nurfi | 5051251009 |
+| 17 | Rufaidah Aslam | 5030251131 |
+| 18 | Atmariani Nova Larasati | 5003251102 |
+| 19 | Eka Cahya Rahmadana | 5056251026 |
+
+**B. Peserta Hadir Sebagian (15 orang)**
+
+| No | Nama | NRP |
+|---|---|---|
+| 1 | Hanifa Nabi'il Wining | 5001251022 |
+| 2 | Hafiz Laudza | 5008251051 |
+| 3 | Khansa Alya Zahra | 5011251102 |
+| 4 | Muhammad Zacky Avior Genubie | 5020251018 |
+| 5 | Syafa Aulia Ramadhani | 5004251055 |
+| 6 | Ahmad Rifa'i Setiawan | 5017251021 |
+| 7 | Farrel Nizar Andhika | 2040251034 |
+| 8 | Evelyna Ega Daniswari | 5028251005 |
+| 9 | Shafaa Chaila Fatimah Az-Zahra | 5028151047 |
+| 10 | Irsyad Akbar | 5025251243 |
+| 11 | Annida Ramadhani | 5013251078 |
+| 12 | Aufaa Izza Darmawan | 5015251144 |
+| 13 | Salwa Hafizha Herza Putri | 5045251035 |
+| 14 | Tiara Kumala Farid | `[ISI: NRP]` |
+| 15 | Wahyu Zakila Putri | 5004251067 |
+
+*Catatan: Peserta hadir sebagian adalah peserta yang tidak mengikuti seluruh sesi materi (izin pada sebagian materi atau hadir pada sebagian sesi). Data diolah dari presensi, Form Umpan Balik, dan Form Perizinan. Total peserta yang hadir: 34 orang.*
 
 <div style="page-break-after: always;"></div>
 
@@ -538,7 +578,7 @@ Waktu dan tempat penyelenggaraan:
 
 **Komponen**  
 - **Jumlah panitia:** ±10 orang  
-- **Jumlah peserta:** ±32 orang  
+- **Jumlah peserta:** ±34 orang  
 
 **Agenda Kegiatan**  
 Pembukaan, Sambutan Ketua Pelaksana dan Ketua Umum, *Stadium Generale* oleh Moch. Alif Nasrullah, *Pre-Test*, Materi 1 (“Arsitektur Amanah”), Materi 2 (“Seni Eksekusi”), Ishoma Dzuhur, Materi 3 (“Simpul Organisasi”), *Briefing* dan Simulasi Taktis, Presentasi Hasil Simulasi, Salat Ashar, Materi 4 (“Saujana Manarul Ilmi”), *Post-Test*, *Briefing* KPP, dan Penutup.
