@@ -368,7 +368,7 @@ Tempat : Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS
 | 1 | Muhammad Fasya Atthaya Rosyada | 5054251006 |
 | 2 | Muhammad Murthada Muthahari Nasruddin Dewang | 5012251157 |
 | 3 | Muhammad Rayhan Fasya Mustafa | 5013251027 |
-| 4 | Nashwa Sekar Pambayun | `[ISI: NRP]` |
+| 4 | Nashwa Sekar Pambayun | 5030251054 |
 | 5 | Teuku Rafif Rizqullah | 5014251036 |
 | 6 | Aziz Rahmad Arifin | 5054251002 |
 | 7 | Aflahal Lathifah Wisam | 5003251011 |
@@ -402,7 +402,7 @@ Tempat : Ruang Rapat Barat Utara Masjid Manarul Ilmi ITS
 | 11 | Annida Ramadhani | 5013251078 |
 | 12 | Aufaa Izza Darmawan | 5015251144 |
 | 13 | Salwa Hafizha Herza Putri | 5045251035 |
-| 14 | Tiara Kumala Farid | `[ISI: NRP]` |
+| 14 | Tiara Kumala Farid | 5026251032 |
 | 15 | Wahyu Zakila Putri | 5004251067 |
 
 *Catatan: Peserta hadir sebagian adalah peserta yang tidak mengikuti seluruh sesi materi (izin pada sebagian materi atau hadir pada sebagian sesi). Data diolah dari presensi, Form Umpan Balik, dan Form Perizinan. Total peserta yang hadir: 34 orang.*
